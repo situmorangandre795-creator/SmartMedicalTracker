@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Smart Medical Tracker</string>
+    <string name="hint_patient_name">Nama Pasien</string>
+    <string name="hint_heart_rate">Detak Jantung (BPM)</string>
+    <string name="hint_blood_pressure">Tekanan Darah (mmHg)</string>
+    <string name="btn_submit">Simpan dan Lihat Detail</string>
+    <string name="label_patient_name">Nama: %s</string>
+    <string name="label_heart_rate">Detak Jantung: %s BPM</string>
+    <string name="label_blood_pressure">Tekanan Darah: %s mmHg</string>
+    <string name="title_input">Input Data Pasien</string>
+</resources>
